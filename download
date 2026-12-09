@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# never commit real org chart data ...
+*.xlsx
+*.xlsm
+*.csv
+# ... except the bundled samples and the editable rules
+!samples/*.csv
+!samples/*.xlsx
+!departments/custom_rules.csv
